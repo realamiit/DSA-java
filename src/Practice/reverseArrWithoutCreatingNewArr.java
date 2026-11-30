@@ -12,5 +12,5 @@ public class reverseArrWithoutCreatingNewArr {
 }
 
 
-// time: O(n)  for loop ki wjh  se 
+// time: O(n)  the reason behind is for loop it go time to time 
 // space: O(1)no  use extra space its constant 
