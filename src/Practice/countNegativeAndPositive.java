@@ -1,9 +1,8 @@
 package src.Practice;
 
 public class countNegativeAndPositive {
-    public static void main(String[] args) {
-        int[] arr = {10, -5, 3, -8, 7, -4, 9, 1, -3, 12 };
-        int positive = 0;
+    public static void Filter(int arr[]) {
+       int positive = 0;
         int negative = 0;
         
         for(int i=0; i<arr.length; i++){
@@ -16,6 +15,10 @@ public class countNegativeAndPositive {
         }
         System.out.println("Mere paas "+ positive + " Positive Number's hain");
             System.out.println("Mere paas "+ negative +" Negative Number's hain");
+    }
+    public static void main(String[] args) {
+        int[] arr = {10, -5, 3, -8, 7, -4, 9, 1, -3, 12 };
+       Filter(arr[]);
     }
 
 }
