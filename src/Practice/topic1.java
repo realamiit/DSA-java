@@ -14,7 +14,7 @@ public class topic1 {
         }
            System.out.println("Sum: " + sum);
             double average = sum / 5.0;
-            System.out.println("Average: " + average);
+            System.out.println("Average is : " + average);
             
         sc.close();
     }
@@ -27,7 +27,7 @@ public class topic1 {
 // i=2: num=3, sum=6
 // i=3: num=4, sum=10
 // i=4: num=5, sum=15
-// Loop khatam → print "Sum: 15" → average = 15/5.0 = 3.0
+// Loop khatam → print "Sum: 15" → average is = 15/5.0 = 3.0
 
 // Complexicity
 // time : O(n)  => 5 numbers ke liye loop ek baar chal raha hai (n = number of inputs)
