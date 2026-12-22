@@ -11,7 +11,6 @@ public class findMax {
         }
         System.out.println("Sabse bada mai hi hu malliiik muje aapne dhudh liya: " + max);
     }
-
 }
 //  Complexity
 // time : O(n) Array ka element baar baar cheak ho rha hai 
